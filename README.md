@@ -3,7 +3,7 @@
 Un videojuego que combina plataformas de agilidad y resolución de puzles en un mundo futurista, desarrollado en **Godot Engine** utilizando técnicas de **Sprite3D** (estética retro 2.5D).
 
 👉 **[¡Juega en Itch.io!](https://rubenclon.itch.io/rub-dar)**
-
+👉 **[⬇️ Descarga para Windows(.exe)](https://github.com/RubenClon/Rub-and-Dar/releases/download/v1.0/Rub%20y%20Dar.exe)**
 ---
 
 ## 🤖 El Concepto
